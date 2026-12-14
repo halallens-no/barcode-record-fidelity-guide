@@ -65,7 +65,7 @@ These results describe the selected 755-record cohort and the audit's stated pro
 ## Further reading
 
 - [HalalLens product-data quality audit](https://halallens.no/en/blog/halal-product-data-quality-audit-755-barcode-records-2026)
-- [HalalLens scanner](https://app.halallens.no/)
+- [HalalLens scanner](https://app.halallens.no/?utm_source=github&utm_medium=referral)
 
 The scanner link is contextual: it lets readers see the product flow discussed here. It is not an endorsement of the audit method or a claim that the audit validates scanner performance.
 
